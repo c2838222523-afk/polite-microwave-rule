@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "Please press Clear if you rescue your lunch at 0:01, "
-    "so the next person does not inherit your countdown. Thank you very much!"
+    "Dear colleague, heroically dodging the beep at 0:01 is understood. "
+    "Kindly press Clear, so Dana's lunch needn't begin in your countdown. Thank you!"
 )
 
 
